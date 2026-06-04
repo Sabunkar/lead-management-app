@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "53044784016",
+    "project_id": "lead-management-crm-29ee2",
+    "storage_bucket": "lead-management-crm-29ee2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:53044784016:android:b1314853cb94d0089fe115",
+        "android_client_info": {
+          "package_name": "com.example.lead_management_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJYnj98DExiz2zAaETpp5_cC_qZ_zRw6E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
